@@ -1,0 +1,110 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f9f9f9;
+    color: #333;
+    margin: 0;
+  }
+  nav {
+    background: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    padding: 1rem;
+    margin: 0;
+  }
+  nav a {
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+  }
+  nav a:hover { color: #0078ff; }
+  
+  header {
+    text-align: center;
+    padding: 5rem 1rem;
+    background: linear-gradient(120deg, #e0f7e9, #f7fff9);
+  }
+  header h1 {
+    font-size: 3rem;
+    color: #0078ff;
+  }
+  header button {
+    margin-top: 2rem;
+    padding: 0.8rem 2rem;
+    border: none;
+    background: #0078ff;
+    color: white;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  header button:hover { background: #005ecb; }
+  
+  .card {
+    max-width: 700px;
+    margin: 3rem auto;
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+  .input-area {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+  .input-area input {
+    flex: 1;
+    padding: 0.7rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+  }
+  .input-area button {
+    background: #0078ff;
+    border: none;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  #outputArea p {
+    margin: 0.5rem 0;
+  }
+  #stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 1rem;
+    background: #f1f9ff;
+    padding: 1rem;
+    border-radius: 10px;
+  }
+  .credits {
+    background: #f1f9ff;
+    padding: 3rem;
+    text-align: center;
+  }
+  .member {
+    background: white;
+    margin: 0.5rem auto;
+    padding: 1rem;
+    border-radius: 10px;
+    max-width: 500px;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+  }
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #f7f7f7;
+    color: #777;
+    margin-top: 3rem;
+  }
+  

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoSort | Smart Waste Classifier</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#problem">Problem</a></li>
+    <li><a href="#objectives">Objectives</a></li>
+    <li><a href="#classify">Classify</a></li>
+    <li><a href="#credits">Credits</a></li>
+  </ul>
+</nav>
+
+<header id="home">
+  <h1>EcoSort</h1>
+  <p>Smart Waste Classifier for a Cleaner Tomorrow</p>
+  <button onclick="document.querySelector('#classify').scrollIntoView({behavior:'smooth'})">
+    Start Classifying
+  </button>
+</header>
+
+<section id="classify" class="card">
+  <h2>Waste Classification</h2>
+  <div class="input-area">
+    <input type="text" id="wasteInput" placeholder="Enter a waste item...">
+    <button id="classifyBtn">Classify</button>
+  </div>
+
+  <div id="outputArea">
+    <p><strong>Classification:</strong> <span id="classification">-</span></p>
+    <p><strong>Tip:</strong> <span id="tip">-</span></p>
+  </div>
+
+  <div id="stats">
+    <span>Biodegradable: <b id="bioCount">0</b></span>
+    <span>Recyclable: <b id="recCount">0</b></span>
+    <span>Non-Biodegradable: <b id="nonCount">0</b></span>
+  </div>
+</section>
+
+<section id="credits" class="credits">
+  <h2>Credits</h2>
+  <div class="member">[Member 1] – [Role] – [Non-ADDU Email] – [Mobile]</div>
+  <div class="member">[Member 2] – [Role] – [Non-ADDU Email] – [Mobile]</div>
+  <div class="member">[Member 3] – [Role] – [Non-ADDU Email] – [Mobile]</div>
+</section>
+
+<footer>© 2025 EcoSort Project</footer>
+
+<script src="js.js"></script>
+</body>
+</html>
